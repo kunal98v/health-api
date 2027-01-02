@@ -17,7 +17,7 @@ app.get("/", (req, res) => {
 app.get("/health", (req, res) => {
   res.status(200).json({
     status: "healthy",
-    message: "Health API is running",
+    message
     uptime: process.uptime(),
     timestamp: new Date().toISOString()
   });
