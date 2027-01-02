@@ -1,0 +1,7 @@
+services:
+  health-api:
+    build: .
+    container_name: health-api
+    ports:
+      - "127.0.0.1:3000:3000"
+    restart: unless-stopped
